@@ -1,0 +1,14 @@
+:root {
+  --r-background-color: #f4f3ef;
+  --r-main-font: 'DM Sans', sans-serif;
+  --r-heading-font: 'Manrope', sans-serif;
+  --r-heading-color: #17233c;
+  --r-main-color: #3e424b;
+  --r-link-color: #702b43;
+  --r-selection-background-color: #a9c7e8;
+}
+.reveal h1, .reveal h2 { letter-spacing: -.045em; font-weight: 800; }
+.reveal h1 { font-size: 2.45em; }
+.reveal h1 em { color: #702b43; font-family: Georgia, serif; font-weight: 400; }
+.reveal .eyebrow { color: #702b43; font-size: .34em; font-weight: 700; letter-spacing: .18em; }
+.reveal p { font-size: .72em; line-height: 1.6; }
