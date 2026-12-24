@@ -40,6 +40,9 @@ Open the local address printed by Vite.
 - `npm run slides` — run the Slidev starter deck.
 - `npm run ocean` — run the ocean-themed 8-slide deck with photo and watercolor imagery.
 - `npm run ocean:build` — build the Ocean Editorial deck.
+- `npm run ocean:pdf` — export the Ocean Editorial deck to PDF.
+- `npm run ocean:pptx` — export editable PowerPoint.
+- `npm run ocean:html` — export a self-contained HTML presentation.
 - `npm run slides:build` — build the Slidev deck.
 - `npm run slides:export` — export the Slidev deck to PowerPoint.
 - `npm run reveal` — run the Reveal.js demo.
@@ -83,3 +86,12 @@ npm run build
 ## License
 
 The studio code is MIT. Third-party dependencies and assets retain their respective licenses; review each source before redistributing exported material.
+
+
+For the Ocean Editorial deck, first install Chromium once with `npx playwright install chromium`, then run one of:
+
+```bash
+npm run ocean:pdf
+npm run ocean:pptx
+npm run ocean:html
+```
