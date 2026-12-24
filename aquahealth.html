@@ -183,7 +183,8 @@ tr.highlight td{background:#e7edf0;color:#163f55}
 </style><style>
 /* Print/PDF fix: preserve card grids instead of collapsing them into vertical flex stacks. */
 @media print {
-  .grid.content { display: grid !important; align-content: stretch; }
+  .grid.content { display: grid !important; flex: 0 0 68% !important; height: 68% !important; min-height: 0 !important; grid-auto-rows: minmax(0, 1fr); align-content: stretch; overflow: visible !important; }
+  .grid.content > .card { display: block !important; visibility: visible !important; min-height: 0 !important; }
   .grid.content.two { grid-template-columns: 1fr 1fr; }
   .grid.content.three { grid-template-columns: repeat(3, 1fr); }
   .grid.content.four { grid-template-columns: repeat(4, 1fr); }
