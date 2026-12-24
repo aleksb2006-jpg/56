@@ -20,3 +20,7 @@ jobs:
         run: npm install
       - name: Build studio
         run: npm run build
+      - name: Build default Slidev deck
+        run: npm run slides:build
+      - name: Build Ocean Editorial deck
+        run: npm run ocean:build
