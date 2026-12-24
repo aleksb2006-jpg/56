@@ -34,7 +34,8 @@ jobs:
             await Promise.all(images.map(img => img.complete ? Promise.resolve() : new Promise(resolve => { img.onload = resolve; img.onerror = resolve; })));
           });
           await page.emulateMedia({ media: 'print' });
-          await page.pdf({ path: 'AquaHealth-presentation.pdf', printBackground: true, preferCSSPageSize: true, landscape: true });
+          await page.addStyleTag({ content: '@page { size: 13.333in 7.5in; margin: 0 }' });
+          await page.pdf({ path: 'AquaHealth-presentation.pdf', printBackground: true, preferCSSPageSize: true, width: '13.333in', height: '7.5in', margin: { top: '0', right: '0', bottom: '0', left: '0' } });
           await browser.close();
           NODE
       - name: Upload PDF
