@@ -73,6 +73,7 @@ async function copyPalette() {
       <a class="nav-item active" href="#overview"><Presentation :size="17" /> Презентации</a>
       <a class="nav-item" href="#themes"><Palette :size="17" /> Дизайн-система</a>
       <a class="nav-item" href="#tools"><Shapes :size="17" /> Инструменты</a>
+      <a class="nav-item" href="#ai-tools"><Sparkles :size="17" /> AI-генераторы</a>
       <a class="nav-item" href="#start"><BookOpen :size="17" /> Как запустить</a>
 
       <div class="side-bottom">
@@ -126,6 +127,16 @@ async function copyPalette() {
             <div class="tool-icon"><Shapes :size="20" /></div>
             <div class="tool-copy"><h3>Lucide + Iconify</h3><p>Иконки для интерфейсов, схем, карточек и слайдов.</p></div>
             <span class="tool-tag">ASSETS</span>
+          </article>
+          <article class="tool-card">
+            <div class="tool-icon"><BookOpen :size="20" /></div>
+            <div class="tool-copy"><h3>Marp</h3><p>Быстрые слайды из Markdown с конвертацией в HTML и другие форматы.</p></div>
+            <span class="tool-tag">MARKDOWN</span>
+          </article>
+          <article class="tool-card">
+            <div class="tool-icon"><Layers3 :size="20" /></div>
+            <div class="tool-copy"><h3>impress.js</h3><p>Пространственные презентации с CSS-трансформациями.</p></div>
+            <span class="tool-tag">MOTION</span>
           </article>
         </div>
       </section>
@@ -182,10 +193,26 @@ async function copyPalette() {
         </section>
       </section>
 
+      <section id="ai-tools" class="ai-section">
+        <div class="section-head"><div><div class="section-kicker">03 / AI GENERATORS</div><h2>Дополнительные AI-инструменты</h2></div><span class="small-note">Запускаются отдельно от студии</span></div>
+        <div class="tool-grid">
+          <a class="tool-card external-card" href="https://github.com/presenton/presenton" target="_blank" rel="noreferrer">
+            <div class="tool-icon"><Sparkles :size="20" /></div>
+            <div class="tool-copy"><h3>Presenton</h3><p>Самостоятельный AI-генератор презентаций с Docker-запуском и экспортом PPTX.</p></div>
+            <span class="tool-tag">DOCKER ↗</span>
+          </a>
+          <a class="tool-card external-card" href="https://github.com/xingjunm/autoppt" target="_blank" rel="noreferrer">
+            <div class="tool-icon"><BookOpen :size="20" /></div>
+            <div class="tool-copy"><h3>AutoPPT</h3><p>Навык для AI-агента, который собирает интерактивные HTML-учебные материалы.</p></div>
+            <span class="tool-tag">CODEX SKILL ↗</span>
+          </a>
+        </div>
+      </section>
+
       <section id="start" class="start-panel">
         <div class="start-mark"><Sparkles :size="18" /></div>
         <div>
-          <div class="section-kicker">03 / GET STARTED</div>
+          <div class="section-kicker">04 / GET STARTED</div>
           <h2>Запуск на своём компьютере</h2>
           <p>Установи Node.js 22.22 или новее, затем выполни команды в папке проекта.</p>
           <code>npm install <span>→</span> npm run dev</code>
@@ -206,7 +233,7 @@ async function copyPalette() {
 .brand{display:flex;align-items:center;gap:11px;text-decoration:none;font:800 14px Manrope,sans-serif;letter-spacing:2px}.brand-mark{width:34px;height:34px;background:var(--navy);color:white;border-radius:11px;display:grid;place-items:center}.brand-dot{color:var(--burgundy)}
 .side-label,.section-kicker{font:700 10px Manrope,sans-serif;letter-spacing:1.55px;color:#96969a}.side-label{margin:57px 0 14px 9px}.nav-item{height:44px;padding:0 12px;display:flex;align-items:center;gap:11px;text-decoration:none;color:#747780;font-size:13px;border-radius:11px;margin:2px 0}.nav-item.active{color:var(--navy);background:#eaeef3;font-weight:700}.side-bottom{margin-top:auto;display:flex;align-items:center;gap:9px;color:#85878b;font-size:11px;padding:12px 5px}.status-dot,.online-dot{width:7px;height:7px;background:#77b68a;border-radius:50%}
 .content{padding:0 5.2%;max-width:1450px;width:100%;margin:0 auto}.topbar{height:73px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;color:#85878c;font-size:11px}.crumb span{padding:0 9px;color:#c0bdb7}.top-right{display:flex;align-items:center;gap:8px;font-size:9px;font-weight:700;letter-spacing:1.1px}.intro{padding:64px 0 50px;max-width:720px}.eyebrow{display:flex;align-items:center;gap:8px;color:var(--burgundy);font:700 10px Manrope,sans-serif;letter-spacing:1.6px}.intro h1{font:700 clamp(42px,5vw,68px)/1.07 Manrope,sans-serif;letter-spacing:-3.8px;margin:21px 0 18px;color:var(--navy)}.intro h1 em{font-family:Georgia,serif;color:var(--burgundy);font-weight:400}.intro p{max-width:600px;color:#747780;font-size:14px;line-height:1.8;margin:0}.intro-actions{display:flex;align-items:center;gap:20px;margin-top:24px}.primary-link{display:inline-flex;align-items:center;gap:9px;padding:11px 15px;border-radius:9px;background:var(--navy);color:#fff;text-decoration:none;font-size:11px;font-weight:700}.secondary-link{font-size:11px;color:#6e7179;text-decoration:none}
-.section-head{display:flex;justify-content:space-between;align-items:end;margin:0 0 17px}.section-head h2{font:700 22px Manrope,sans-serif;letter-spacing:-.7px;margin:7px 0 0;color:#242832}.small-note{font-size:10px;color:#92939a;padding-bottom:4px}.tool-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.tool-card{position:relative;min-height:112px;background:rgba(255,255,255,.77);border:1px solid #e8e6e0;border-radius:16px;padding:19px;display:flex;gap:14px;align-items:flex-start}.tool-card.featured{background:#fff;border-color:#d9dfe8}.tool-icon{width:39px;height:39px;border-radius:12px;display:grid;place-items:center;background:#edf0f4;color:var(--navy);flex:none}.tool-copy h3{margin:1px 0 6px;font:700 14px Manrope,sans-serif}.tool-copy p{margin:0;max-width:280px;color:#81838a;font-size:11px;line-height:1.6}.tool-tag{margin-left:auto;color:#a1a1a4;font:700 8px Manrope,sans-serif;letter-spacing:1px}
+.section-head{display:flex;justify-content:space-between;align-items:end;margin:0 0 17px}.section-head h2{font:700 22px Manrope,sans-serif;letter-spacing:-.7px;margin:7px 0 0;color:#242832}.small-note{font-size:10px;color:#92939a;padding-bottom:4px}.tool-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.tool-card{position:relative;min-height:112px;background:rgba(255,255,255,.77);border:1px solid #e8e6e0;border-radius:16px;padding:19px;display:flex;gap:14px;align-items:flex-start}.tool-card.featured{background:#fff;border-color:#d9dfe8}.external-card{color:inherit;text-decoration:none;transition:transform .18s,border-color .18s}.external-card:hover{transform:translateY(-2px);border-color:#b9c5d7}.ai-section{margin-top:42px}.tool-icon{width:39px;height:39px;border-radius:12px;display:grid;place-items:center;background:#edf0f4;color:var(--navy);flex:none}.tool-copy h3{margin:1px 0 6px;font:700 14px Manrope,sans-serif}.tool-copy p{margin:0;max-width:280px;color:#81838a;font-size:11px;line-height:1.6}.tool-tag{margin-left:auto;color:#a1a1a4;font:700 8px Manrope,sans-serif;letter-spacing:1px}
 .themes-section{margin-top:48px}.theme-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.theme-card{text-align:left;padding:9px;border:1px solid #e5e2dc;border-radius:16px;background:#fff;cursor:pointer;min-width:0;transition:border-color .18s,box-shadow .18s}.theme-card.chosen{border-color:var(--navy);box-shadow:0 0 0 1px var(--navy)}.theme-preview{height:119px;border-radius:10px;padding:10px;overflow:hidden}.editorial{background:#f0eee8}.midnight{background:#151c2a}.neon{background:#111}.preview-top{display:flex;gap:4px}.preview-top span{width:5px;height:5px;background:#b9b8b2;border-radius:50%}.midnight .preview-top span{background:#69748b}.neon .preview-top span{background:#b7ff00}.preview-content{padding:16px 13px}.preview-line{width:28%;height:4px;background:#a7b9d1;border-radius:5px;margin-bottom:8px}.preview-title{height:13px;width:68%;background:#17233c;border-radius:3px}.preview-blocks{display:flex;gap:5px;margin-top:12px}.preview-blocks i{display:block;width:28%;height:24px;border-radius:4px;background:#d8dfe8}.editorial .preview-blocks i:nth-child(2){background:#702b43}.midnight .preview-title{background:#f5f2eb}.midnight .preview-blocks i{background:#34425d}.midnight .preview-blocks i:nth-child(2){background:#7c9bff}.neon .preview-line,.neon .preview-blocks i:nth-child(2){background:#b7ff00}.neon .preview-title{background:white}.neon .preview-blocks i{background:#343434}.theme-info{display:flex;justify-content:space-between;align-items:start;padding:12px 5px 8px}.theme-info h3{font:700 12px Manrope,sans-serif;margin:0 0 4px}.theme-info p{font-size:9px;color:#92939a;margin:0}.selected-mark{width:19px;height:19px;display:grid;place-items:center;background:var(--navy);color:white;border-radius:50%;font-size:11px}.swatches{display:flex;gap:5px;padding:0 5px 4px}.swatches i{width:17px;height:17px;border-radius:5px;border:1px solid rgba(0,0,0,.06)}
 .palette-panel{margin-top:18px;border:1px solid var(--line);border-radius:16px;padding:19px 21px;background:rgba(255,255,255,.55);display:flex;justify-content:space-between;align-items:center;gap:20px}.palette-panel h3{font:700 14px Manrope,sans-serif;margin:6px 0 3px}.palette-panel p{font-size:10px;color:#909199;margin:0}.palette-right{display:flex;align-items:center;gap:18px}.palette-chips{display:flex;gap:12px}.palette-chips span{font:10px ui-monospace,monospace;color:#777;display:flex;align-items:center;gap:5px}.palette-chips i{width:14px;height:14px;border:1px solid #ddd;border-radius:50%}.copy-button{border:1px solid #dedbd4;background:#fff;border-radius:8px;padding:9px 12px;font-size:10px;cursor:pointer;white-space:nowrap}
 .start-panel{margin-top:20px;padding:20px;border:1px solid #e6e3dc;border-radius:16px;background:#fff;display:flex;gap:15px;align-items:flex-start}.start-mark{width:38px;height:38px;display:grid;place-items:center;border-radius:11px;background:#f0edf0;color:var(--burgundy);flex:none}.start-panel h2{font:700 15px Manrope,sans-serif;margin:6px 0}.start-panel p{margin:0 0 11px;color:#85878c;font-size:11px}.start-panel code{display:inline-block;background:#f3f2ee;color:#31343c;padding:8px 10px;border-radius:7px;font-size:11px}.start-panel code span{color:var(--burgundy);padding:0 4px}
