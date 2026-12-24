@@ -18,7 +18,10 @@
     "marp:html": "marp slides/marp.md --html --output marp-output.html",
     "pptx:example": "node scripts/export-pptx.mjs",
     "ocean": "slidev slides/ocean.md",
-    "ocean:build": "slidev build slides/ocean.md"
+    "ocean:build": "slidev build slides/ocean.md",
+    "ocean:pdf": "slidev export slides/ocean.md --format pdf",
+    "ocean:pptx": "slidev export slides/ocean.md --format pptx-editable",
+    "ocean:html": "slidev export slides/ocean.md --format html"
   },
   "dependencies": {
     "@iconify/vue": "^5.0.6",
