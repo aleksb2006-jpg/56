@@ -180,7 +180,16 @@ tr.highlight td{background:#e7edf0;color:#163f55}
 .progress{background:linear-gradient(90deg,#d58e83,#e7c98e)}
 @media(max-width:700px){.slide:not(.cover)::before{opacity:.09}.card:after{opacity:.4}.cover h1{font-size:clamp(64px,18vw,110px)}}
 
-</style></head>
+</style><style>
+/* Print/PDF fix: preserve card grids instead of collapsing them into vertical flex stacks. */
+@media print {
+  .grid.content { display: grid !important; align-content: stretch; }
+  .grid.content.two { grid-template-columns: 1fr 1fr; }
+  .grid.content.three { grid-template-columns: repeat(3, 1fr); }
+  .grid.content.four { grid-template-columns: repeat(4, 1fr); }
+}
+</style>
+</head>
 <body><main class="stage"><div class="deck" id="deck">
 <section class="slide active cover photo">
 <div class="eyebrow">AQUAHEALTH　↗　 /　ГРУППОВОЙ ПРОЕКТ · 2026</div><div class="ornament">●<br>●<br>●</div>
