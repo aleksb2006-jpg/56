@@ -30,3 +30,11 @@ The sample deck at `slides/ocean.md` uses remote reference imagery in a blue-gre
 - Dolphin and nautical watercolor: [Public Domain Pictures](https://www.publicdomainpictures.net/pictures/660000/velka/dolphin-nautical-background-art-1736328007Lhv.jpg). Listed as public domain on its source page.
 
 The sample uses remote image URLs, so an internet connection is needed while presenting or building it. Check the original source pages before reusing assets outside this demonstration.
+
+
+Additional Public Domain Pictures artwork used in the deck:
+- Curling watercolor wave: https://www.publicdomainpictures.net/pictures/540000/velka/ocean-curl-watercolor-art.jpg
+- Blue watercolor stingray: https://www.publicdomainpictures.net/pictures/680000/velka/image-17434884293cf.jpg
+- Watercolor jellyfish: https://www.publicdomainpictures.net/pictures/600000/velka/image-17128596324LM.jpg
+
+These listings identify the artwork as public domain / CC0. The sample links to the source files directly; keep source attribution notes when adapting the deck.
