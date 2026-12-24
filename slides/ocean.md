@@ -91,7 +91,7 @@ transition: fade
       <div class="salt-note"><span>01</span> ВЫВЕТРИВАНИЕ ПОРОД <i></i><span>02</span> РЕЧНОЙ СТОК <i></i><span>03</span> ГИДРОТЕРМАЛЬНЫЕ ИСТОЧНИКИ</div>
     </div>
     <div class="salt-photo">
-      <img src="https://images.unsplash.com/photo-1678985690749-f3847eb01d2b?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=80&w=1600" alt="Крупная океанская волна" />
+      <img src="https://www.publicdomainpictures.net/pictures/540000/velka/ocean-curl-watercolor-art.jpg" alt="Акварельная иллюстрация закручивающейся океанской волны" />
       <span>СОЛЁНОСТЬ — ЧАСТЬ БАЛАНСА ОКЕАНА</span>
     </div>
   </div>
@@ -104,7 +104,7 @@ transition: fade
   <div class="page-top"><span>05 / SEAFLOOR</span><span>BY THE OCEAN</span></div>
   <div class="cream-card floor-card">
     <div class="floor-art">
-      <img src="https://www.publicdomainpictures.net/pictures/720000/nahled/marine-life-collection-art-1757566801PkL.jpg" alt="Акварельные морские животные" />
+      <img src="https://www.publicdomainpictures.net/pictures/680000/velka/image-17434884293cf.jpg" alt="Акварельная иллюстрация ската" />
       <div class="art-label">THE DEEP BLUE</div>
     </div>
     <div class="floor-copy">
@@ -130,7 +130,7 @@ transition: fade
       <div class="big-stat"><strong>80<span>%+</span></strong><small>океана остаётся недостаточно изученным</small></div>
     </div>
     <div class="explore-art">
-      <img src="https://www.publicdomainpictures.net/pictures/660000/velka/dolphin-nautical-background-art-1736328007Lhv.jpg" alt="Подводная акварельная иллюстрация с дельфинами и морскими звёздами" />
+      <img src="https://www.publicdomainpictures.net/pictures/600000/velka/image-17128596324LM.jpg" alt="Акварельная иллюстрация медуз в толще океана" />
     </div>
   </div>
   <div class="page-foot"><span>ОКЕАН И ИССЛЕДОВАНИЯ</span><span>07</span></div>
