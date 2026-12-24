@@ -1,0 +1,34 @@
+{
+  "name": "presentation-design-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.22.0"
+  },
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "slides": "slidev slides/index.md",
+    "slides:build": "slidev build slides/index.md",
+    "slides:export": "slidev export slides/index.md --format pptx",
+    "reveal": "vite --open /reveal.html",
+    "pptx:example": "node scripts/export-pptx.mjs"
+  },
+  "dependencies": {
+    "@iconify/vue": "^5.0.6",
+    "@lucide/vue": "^1.96.0",
+    "pptxgenjs": "^4.0.1",
+    "reveal.js": "^6.0.2",
+    "vue": "^3.5.44"
+  },
+  "devDependencies": {
+    "@slidev/cli": "^53.5.2",
+    "@slidev/theme-default": "^0.25.0",
+    "@vitejs/plugin-vue": "^6.0.10",
+    "typescript": "^6.0.3",
+    "vite": "^8.3.5",
+    "vue-tsc": "^3.3.14"
+  }
+}
