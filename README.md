@@ -38,6 +38,8 @@ Open the local address printed by Vite.
 
 - `npm run build` — type-check and build the studio.
 - `npm run slides` — run the Slidev starter deck.
+- `npm run ocean` — run the ocean-themed 8-slide deck with photo and watercolor imagery.
+- `npm run ocean:build` — build the Ocean Editorial deck.
 - `npm run slides:build` — build the Slidev deck.
 - `npm run slides:export` — export the Slidev deck to PowerPoint.
 - `npm run reveal` — run the Reveal.js demo.
