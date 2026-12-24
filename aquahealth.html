@@ -57,6 +57,56 @@ td:last-child,th:last-child{text-align:right}tr:last-child td{border-bottom:0}tr
 .hint{position:fixed;right:18px;bottom:22px;font-size:10px;color:#527080;letter-spacing:.1em}
 @media(max-width:700px){.stage{padding:0}.deck{width:100vw;height:100vh;aspect-ratio:auto}.slide{padding:7%}.slide:after{inset:6px}.footer{left:7%;right:7%;bottom:4%}.hero-split{grid-template-columns:1fr}.hero-img{display:none}.grid{gap:7px}.card{padding:3%}}
 @media print{html,body{overflow:visible;background:white}.stage{display:block;padding:0;background:white}.deck{width:100%;height:auto;aspect-ratio:auto;overflow:visible;box-shadow:none;border:0}.slide{position:relative;display:flex!important;width:100%;height:56.25vw;page-break-after:always;animation:none}.nav,.progress,.hint{display:none}@page{size:landscape;margin:0}}
+
+/* AQUAHEALTH ART-DIRECTION REFRESH */
+:root{--sea:#426f91;--sea2:#173f55;--deep:#0b2d3d;--ink:#163849;--cream:#f6f1e7;--paper:#fffdf8;--foam:#e2eceb;--muted:#5e747c;--coral:#d97868;--gold:#c8a35d;--line:rgba(22,56,73,.17);--shadow:0 28px 90px rgba(8,31,43,.28)}
+html,body{background:#102f40}
+.stage{background:radial-gradient(ellipse at 18% 10%,#dce9e7 0,#b9cdd0 42%,#7d9ba6 100%);padding:clamp(10px,2.4vw,32px)}
+.deck{background:#102f40;border:1px solid rgba(255,255,255,.55);box-shadow:0 34px 100px rgba(5,24,34,.38)}
+.slide{isolation:isolate;background:#f6f1e7}
+.slide:not(.cover)::before{content:"";position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center;opacity:.23;filter:saturate(.82) contrast(1.05);transform:scale(1.015)}
+.slide:not(.cover)::after{z-index:-1;inset:10px;border:1px solid rgba(255,255,255,.58);box-shadow:inset 0 0 0 1px rgba(23,63,85,.05)}
+.slide:nth-child(2)::before{background-image:url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=2200&q=88')}
+.slide:nth-child(3)::before{background-image:url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=2200&q=88')}
+.slide:nth-child(4)::before{background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=2200&q=85')}
+.slide:nth-child(5)::before{background-image:url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=2200&q=88')}
+.slide:nth-child(6)::before{background-image:url('https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=2200&q=85')}
+.slide:nth-child(7)::before{background-image:url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=2200&q=88')}
+.slide:nth-child(8)::before{background-image:url('https://images.unsplash.com/photo-1473116763249-2ffaa01cf1 Spot?auto=format&fit=crop&w=2200&q=85')}
+.slide:nth-child(9)::before{background-image:url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=2200&q=88')}
+.slide:nth-child(10)::before{background-image:url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=2200&q=88')}
+.slide:nth-child(11)::before{background-image:url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=2200&q=88')}
+.slide:nth-child(12)::before{background-image:url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=2200&q=88')}
+.slide:nth-child(13)::before{background-image:url('https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=2200&q=85')}
+.slide:nth-child(14)::before{background-image:url('https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=2200&q=88')}
+.slide:nth-child(15)::before{background-image:url('https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=2200&q=88')}
+.slide:not(.cover) .card{background:rgba(255,253,248,.91);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.88);border-radius:5px 18px 5px 18px;box-shadow:0 12px 34px rgba(17,54,70,.10)}
+.slide:not(.cover) .card.dark{background:linear-gradient(145deg,rgba(10,48,65,.96),rgba(30,83,103,.94));color:#fff;border:1px solid rgba(255,255,255,.15)}
+.slide:not(.cover) .card.blue{background:rgba(224,237,235,.93)}
+.slide:not(.cover) .card.coral{background:rgba(246,224,215,.94)}
+.slide:not(.cover) .card.gold{background:rgba(242,233,211,.95)}
+.kicker{color:#b75e50;letter-spacing:.28em;font-size:clamp(8px,.72vw,12px)}
+h2{font-size:clamp(26px,3.25vw,52px);line-height:1.02;letter-spacing:-.055em;color:#12394c;max-width:84%;margin-bottom:1.4%}
+.subtitle{color:#48636d;font-size:clamp(10px,1vw,16px);max-width:72%;margin-bottom:2%}
+.footer{color:#506d77;letter-spacing:.17em}
+.note{background:rgba(255,253,248,.88);border-left:4px solid #d97868;box-shadow:0 8px 24px rgba(17,54,70,.07)}
+.table-wrap{background:rgba(255,253,248,.96);backdrop-filter:blur(10px);box-shadow:0 14px 34px rgba(17,54,70,.09);border-radius:5px 18px 5px 18px}
+th{background:#173f55;color:#f8f3e8}
+tr.highlight td{background:#e8d9c6;color:#12394c}
+.metric{color:#bd6658}
+.bar{background:#d6e0df}.bar span{background:linear-gradient(90deg,#426f91,#d97868)}
+/* asymmetrical editorial details */
+.slide:not(.cover) .content{position:relative}
+.slide:not(.cover) h2:after{content:"";display:block;width:74px;height:4px;margin-top:14px;background:linear-gradient(90deg,#d97868,#d8b46c);border-radius:9px}
+.slide:nth-child(2),.slide:nth-child(4),.slide:nth-child(7),.slide:nth-child(10),.slide:nth-child(13){background:#e9efeb}
+.slide:nth-child(2)::before,.slide:nth-child(4)::before,.slide:nth-child(7)::before,.slide:nth-child(10)::before,.slide:nth-child(13)::before{opacity:.30}
+.cover{background-size:cover;background-position:center}
+.cover:before{background:linear-gradient(90deg,rgba(4,31,43,.72),rgba(4,31,43,.18) 78%),linear-gradient(0deg,rgba(4,31,43,.36),transparent 65%)}
+.cover h1{max-width:75%;text-shadow:0 8px 38px rgba(0,0,0,.2)}
+.nav{background:rgba(9,43,59,.94);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(18px)}
+.progress{background:linear-gradient(90deg,#d97868,#e6c27b)}
+@media(max-width:700px){.slide:not(.cover)::before{opacity:.17}.slide:not(.cover) .card{backdrop-filter:blur(8px)}}
+
 </style></head>
 <body><main class="stage"><div class="deck" id="deck">
 <section class="slide active cover photo">
