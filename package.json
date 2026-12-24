@@ -16,7 +16,9 @@
     "reveal": "vite --open /reveal.html",
     "impress": "vite --open /impress.html",
     "marp:html": "marp slides/marp.md --html --output marp-output.html",
-    "pptx:example": "node scripts/export-pptx.mjs"
+    "pptx:example": "node scripts/export-pptx.mjs",
+    "ocean": "slidev slides/ocean.md",
+    "ocean:build": "slidev build slides/ocean.md"
   },
   "dependencies": {
     "@iconify/vue": "^5.0.6",
